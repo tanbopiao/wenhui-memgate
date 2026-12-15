@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wenhui-memgate"
+version = "0.1.0"
+description = "问讳·记忆控制指令闸门：不入存/遗忘/搁置三类用户指令在写入存储侧强制执行，未识指令fail-closed、只讳不毁、逐令留痕，纯标准库零依赖"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["agent", "memory", "control", "incognito", "forget", "withhold", "fail-closed", "mcp"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+dependencies = ["mcp>=1.0,<2"]
+
+[project.scripts]
+wenhui-mcp-server = "wenhui_mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["wenhui_mcp_server"]
+packages = ["wenhui_memgate"]
