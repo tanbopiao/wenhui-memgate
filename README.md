@@ -77,3 +77,12 @@ python -m pytest tests/   # 单测
 ## License
 
 MIT
+
+## Agent 一键接入
+
+```bash
+# 安装与使用见 README 快速开始节
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
