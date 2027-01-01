@@ -2,6 +2,8 @@ mcp-name: io.github.tanbopiao/wenhui-memgate
 
 # 问讳 · 记忆控制指令闸门（wenhui-memgate）
 
+[![治理工具链](https://img.shields.io/badge/%E6%B2%BB%E7%90%86%E5%B7%A5%E5%85%B7%E9%93%BE-%E5%8D%81%E4%BA%8C%E4%BB%93%E4%B8%BB%E9%93%BE-blue)](https://www.huodouai.com/whitepaper/governance-toolchain-20261230.html)
+
 **用户对记忆的控制指令，不能靠模型自觉，要在写入存储侧强制执行。**
 
 MemCtrl（arXiv:2612.16892，2026-12-10）对六个记忆系统与 ChatGPT/Claude 实测：
